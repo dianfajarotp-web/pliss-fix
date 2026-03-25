@@ -1,0 +1,129 @@
+{
+    "users": {
+        "fajar": {
+            "password": "123",
+            "role": "supervisor",
+            "nama": "fajar"
+        },
+        "juju": {
+            "password": "111",
+            "role": "staff_gudang",
+            "nama": "jujur"
+        },
+        "kuku": {
+            "password": "222",
+            "role": "staff_toko",
+            "nama": "kukur"
+        }
+    },
+    "barang": {
+        "b1": {
+            "id": "b1",
+            "nama": "bolu",
+            "harga": 3000,
+            "stok": 0,
+            "created_at": "24-03-2026 23:57",
+            "updated_at": "24-03-2026 23:57"
+        },
+        "b2": {
+            "id": "b2",
+            "nama": "permen",
+            "harga": 2000,
+            "stok": 0,
+            "created_at": "25-03-2026 11:51",
+            "updated_at": "25-03-2026 11:51"
+        },
+        "b4": {
+            "id": "b4",
+            "nama": "bunga",
+            "harga": 5000,
+            "stok": 0,
+            "created_at": "25-03-2026 12:19",
+            "updated_at": "25-03-2026 12:19",
+            "kategori": "minuman"
+        },
+        "b5": {
+            "id": "b5",
+            "nama": "bolu",
+            "harga": 5000,
+            "stok": 0,
+            "kategori": "makanan",
+            "created_at": "25-03-2026 12:34",
+            "updated_at": "25-03-2026 12:34"
+        },
+        "b9": {
+            "id": "b9",
+            "nama": "pop mie",
+            "harga": 5000,
+            "stok": 0,
+            "kategori": "makanan",
+            "created_at": "25-03-2026 14:00",
+            "updated_at": "25-03-2026 14:00"
+        },
+        "b32": {
+            "id": "b32",
+            "nama": "Lemineral",
+            "harga": 3000,
+            "stok": 0,
+            "kategori": "minuman",
+            "created_at": "25-03-2026 14:02",
+            "updated_at": "25-03-2026 14:02"
+        },
+        "b99": {
+            "id": "b99",
+            "nama": "fanta",
+            "harga": 5000,
+            "stok": 0,
+            "kategori": "minuman",
+            "created_at": "25-03-2026 14:12",
+            "updated_at": "25-03-2026 14:12"
+        }
+    },
+    "supplier": {},
+    "gudang": {
+        "g1": {
+            "nama": "gs",
+            "stok": {
+                "b1": 60,
+                "b5": 40,
+                "b9": 3000,
+                "b32": 923,
+                "b99": 985
+            }
+        }
+    },
+    "toko": {
+        "t1": {
+            "nama": "toko1",
+            "stok": {
+                "b1": 10
+            }
+        },
+        "t2": {
+            "nama": "toko2",
+            "stok": {}
+        }
+    },
+    "distribusi": [
+        {
+            "barang": "b1",
+            "toko": "t1",
+            "jumlah": 10,
+            "gudang": "g1",
+            "history": [
+                {
+                    "status": "\ud83d\udce6 DIKIRIM",
+                    "waktu": "24-03-2026 23:58"
+                },
+                {
+                    "status": "\u2705 PROSES",
+                    "waktu": "24-03-2026 23:59"
+                },
+                {
+                    "status": "\u2705 SAMPAI",
+                    "waktu": "25-03-2026 00:00"
+                }
+            ]
+        }
+    ]
+}
